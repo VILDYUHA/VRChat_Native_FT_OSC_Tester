@@ -6,6 +6,6 @@ This tool emulates data from a face-tracking headset for an avatar, enabling fac
 
 I want to clarify right away: this tool was created with the help of AI. I am not a programmer, and I developed this program for my own personal use. I have no plans to make any profit from it—I simply want it to be useful to others. If you would like to recreate it entirely without the use of AI, please feel free to do so; I have no objections.
 
+https://github.com/user-attachments/assets/c08405fa-1c91-46bb-b3be-dd8a14277235
 <img width="1015" height="702" alt="image" src="https://github.com/user-attachments/assets/c6dfbe80-c8b3-4a57-88d1-70adbfcb83c2" />
 <img width="1020" height="704" alt="image" src="https://github.com/user-attachments/assets/e9dd7448-e577-4175-b69f-680b65f5256e" />
-https://github.com/user-attachments/assets/29d014b5-8690-4fc2-b37a-bc438d81797a
